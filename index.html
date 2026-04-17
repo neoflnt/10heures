@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>10heures Pro - Futur Interface</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="glass-background"></div>
+    
+    <div class="app-container">
+        <nav class="sidebar">
+            <div class="logo">
+                <span class="neon-text">10</span>heures
+            </div>
+            <div class="nav-section">
+                <a href="#" class="nav-item active">Accueil</a>
+                <a href="#" class="nav-item">Explorer</a>
+                <a href="#" class="nav-item">Radio</a>
+            </div>
+        </nav>
+
+        <main class="main-content">
+            <header class="top-bar">
+                <div class="user-profile-glass">
+                     <img src="./a57ebf5a082595205a53213f496a42c1_3.gif" alt="Avatar" width="40">
+                    <span>USER</span>
+                </div>
+            </header>
+
+            <section class="hero-section">
+                <div class="hero-card">
+                    <span>CHOIX DU JOUR</span>
+                    <h1>AVENTADOR</h1>
+                    <button class="btn-primary">ÉCOUTER MAINTENANT</button>
+                </div>
+            </section>
+
+            <section class="grid-section">
+                <h3>SONS GRATUIT</h3>
+                <div class="futuristic-grid">
+                    
+                    <div class="nft-card" data-audio="Koba LaD  - Aventador.mp3" data-title="Aventador" data-artist="Koba LaD" data-img="Koba LaD AVENTADOR.webp">
+                        <div class="card-img">
+                            <img src="Koba LaD AVENTADOR.webp">
+                            <div class="play-overlay"><span>▶</span></div>
+                        </div>
+                        <div class="card-info"><h4>Aventador</h4><p>Koba LaD</p></div>
+                    </div>
+
+                    <div class="nft-card" data-audio="Koba LaD - RR 9.1 feat. Niska.mp3" data-title="RR 9.1" data-artist="Koba LaD" data-img="koba.jpg">
+                        <div class="card-img">
+                            <img src="koba.jpg">
+                            <div class="play-overlay"><span>▶</span></div>
+                        </div>
+                        <div class="card-info"><h4>RR 9.1</h4><p>Koba LaD ft. Niska</p></div>
+                    </div>
+
+                    <div class="nft-card" data-audio="R2 - Ruinart.mp3" data-title="Ruinart" data-artist="R2" data-img="r2 ruinart.webp">
+                        <div class="card-img">
+                            <img src="r2 ruinart.webp">
+                            <div class="play-overlay"><span>▶</span></div>
+                        </div>
+                        <div class="card-info"><h4>Ruinart</h4><p>R2</p></div>
+                    </div>
+
+                    <div class="nft-card" data-audio="La Mano 1.9 - Canon Ft. Niska (Clip Officiel).mp3" data-title="Canon" data-artist="La Mano 1.9" data-img="canon LA MANO1.9.webp">
+                        <div class="card-img">
+                            <img src="canon LA MANO1.9.webp">
+                            <div class="play-overlay"><span>▶</span></div>
+                        </div>
+                        <div class="card-info"><h4>Canon</h4><p>La Mano 1.9</p></div>
+                    </div>
+
+                    <div class="nft-card" data-audio="JKSN - Seine Saint-Denis (Clip Officiel).mp3" data-title="Seine Saint-Denis" data-artist="JKSN" data-img="https://picsum.photos/200/200?random=20">
+                        <div class="card-img">
+                            <img src="./seine saint denis.webp">
+                            <div class="play-overlay"><span>▶</span></div>
+                        </div>
+                        <div class="card-info"><h4>Seine Saint-Denis</h4><p>JKSN</p></div>
+                    </div>
+
+                    <div class="nft-card" data-audio="ON EST DEUX.mp3" data-title="ON EST DEUX" data-artist="Inconnu" data-img="https://picsum.photos/200/200?random=21">
+                        <div class="card-img">
+                            <img src="./KLM ON EST DEUX.webp">
+                            <div class="play-overlay"><span>▶</span></div>
+                        </div>
+                        <div class="card-info"><h4>ON EST DEUX</h4><p>Artiste</p></div>
+                    </div>
+
+                    <div class="nft-card" data-audio="Tu connais.mp3" data-title="Tu connais" data-artist="Inconnu" data-img="https://picsum.photos/200/200?random=22">
+                        <div class="card-img">
+                            <img src="./WERENOI tu connasi deja.webp">
+                            <div class="play-overlay"><span>▶</span></div>
+                        </div>
+                        <div class="card-info"><h4>Tu connais</h4><p>Artiste</p></div>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <footer class="glass-player">
+        <div class="track-details">
+            <img src="https://via.placeholder.com/50" alt="Now playing" id="p-img">
+            <div>
+                <h5 id="p-title">En attente...</h5>
+                <p id="p-artist">Choisis un son</p>
+            </div>
+        </div>
+
+        <div class="controls-container">
+            <div class="playback-btns">
+                <button class="control-btn secondary">
+                    <svg viewBox="0 0 24 24"><path fill="currentColor" d="M6 6h2v12H6zm3.5 6l8.5 6V6z"/></svg>
+                </button>
+                <button class="control-btn play-main" id="mainPlayBtn">
+                    <svg viewBox="0 0 24 24"><path fill="black" d="M8 5v14l11-7z" id="playIcon"/></svg>
+                </button>
+                <button class="control-btn secondary">
+                    <svg viewBox="0 0 24 24"><path fill="currentColor" d="M16 18h2V6h-2zM6 6v12l8.5-6z"/></svg>
+                </button>
+            </div>
+            <div class="progress-area">
+                <span id="currentTime">0:00</span>
+                <div class="progress-bar-wrap">
+                    <div class="progress-fill" id="prog"></div>
+                </div>
+                <span id="duration">0:00</span>
+            </div>
+        </div>
+
+        <div class="extra-controls">
+            <div class="volume-bar-wrap">
+                <span>🔊</span>
+                <div class="v-bar"></div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

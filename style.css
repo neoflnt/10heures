@@ -1,0 +1,226 @@
+:root {
+    --glass: rgba(255, 255, 255, 0.05);
+    --glass-border: rgba(255, 255, 255, 0.1);
+    --neon-cyan: #00f2ff;
+    --neon-purple: #bc13fe;
+    --text-main: #e0e0e0;
+}
+
+body {
+    margin: 0;
+    background: #050505;
+    color: var(--text-main);
+    font-family: 'Poppins', sans-serif;
+    height: 100vh;
+    overflow: hidden;
+}
+
+/* Background animée style nébuleuse */
+.glass-background {
+    position: fixed;
+    width: 100vw;
+    height: 100vh;
+    background: radial-gradient(circle at 20% 30%, #1a1a2e 0%, #050505 100%);
+    z-index: -1;
+}
+
+.app-container {
+    display: flex;
+    height: calc(100vh - 100px);
+}
+
+/* Sidebar futuriste */
+.sidebar {
+    width: 260px;
+    background: rgba(0, 0, 0, 0.4);
+    backdrop-filter: blur(20px);
+    border-right: 1px solid var(--glass-border);
+    padding: 40px 20px;
+}
+
+.neon-text {
+    color: var(--neon-green);
+    text-shadow: 0 0 10px var(--neon-green);
+    font-weight: 800;
+}
+
+.nav-item {
+    display: block;
+    color: #888;
+    text-decoration: none;
+    padding: 12px 15px;
+    margin: 10px 0;
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+.nav-item.active, .nav-item:hover {
+    background: var(--glass);
+    color: white;
+    box-shadow: inset 0 0 10px var(--glass-border);
+}
+
+/* Main Content */
+.main-content {
+    flex: 1;
+    overflow-y: auto;
+    padding: 30px;
+    background: linear-gradient(180deg, rgba(0,242,255,0.03) 0%, transparent 100%);
+}
+
+.hero-card {
+    background: linear-gradient(45deg, #121212, #1a1a1a);
+    padding: 40px;
+    border-radius: 24px;
+    border: 1px solid var(--glass-border);
+    margin-bottom: 40px;
+}
+
+.btn-primary {
+    background: var(--neon-cyan);
+    border: none;
+    padding: 12px 25px;
+    border-radius: 30px;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 0 20px rgba(0, 242, 255, 0.4);
+}
+
+/* Grid & Cards */
+.futuristic-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 25px;
+}
+
+.nft-card {
+    background: var(--glass);
+    padding: 15px;
+    border-radius: 20px;
+    border: 1px solid var(--glass-border);
+    transition: transform 0.3s, border 0.3s;
+}
+
+.nft-card:hover {
+    transform: translateY(-10px);
+    border-color: var(--neon-cyan);
+}
+
+.card-img {
+    position: relative;
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+.card-img img { width: 100%; display: block; }
+
+.play-overlay {
+    position: absolute;
+    top: 0; left: 0; width: 100%; height: 100%;
+    background: rgba(0,0,0,0.5);
+    display: flex; justify-content: center; align-items: center;
+    opacity: 0; transition: 0.3s;
+}
+
+.nft-card:hover .play-overlay { opacity: 1; }
+
+/* Fixed Player */
+.glass-player {
+    position: fixed;
+    bottom: 15px;
+    left: 15px;
+    right: 15px;
+    height: 85px;
+    background: rgba(15, 15, 15, 0.8);
+    backdrop-filter: blur(25px);
+    border: 1px solid var(--glass-border);
+    border-radius: 25px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 30px;
+    z-index: 100;
+}
+
+.track-details img {
+    width: 55px;
+    border-radius: 12px;
+    margin-right: 15px;
+}
+
+.play-main {
+    background: white;
+    width: 45px; height: 45px;
+    border-radius: 50%;
+    border: none;
+    font-size: 20px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.play-main:hover { transform: scale(1.1); box-shadow: 0 0 15px white; }
+
+.progress-bar-wrap {
+    width: 400px;
+    height: 5px;
+    background: #333;
+    border-radius: 10px;
+    margin: 0 15px;
+    position: relative;
+}
+
+.progress-fill {
+    width: 40%;
+    height: 100%;
+    background: linear-gradient(90deg, var(--neon-cyan), var(--neon-purple));
+    border-radius: 10px;
+}
+
+/* Centre tout le bloc de contrôle (boutons + barre) */
+.controls-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 8px; /* Espace entre les boutons et la barre */
+    width: 40%;
+}
+
+/* Force l'alignement des boutons sur une ligne */
+.playback-btns {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+/* Style pour les icônes SVG dans les boutons secondaires */
+.control-btn.secondary svg {
+    width: 22px; /* Taille optimale pour le look "pro" */
+    height: 22px;
+    display: block;
+}
+
+/* Style pour l'icône dans le bouton Play */
+.play-main svg {
+    width: 20px;
+    height: 20px;
+    display: block;
+    margin-left: 2px; /* Correction optique pour le triangle */
+}
+
+/* La barre de progression doit être bien centrée avec les textes de temps */
+.progress-area {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    gap: 10px;
+    color: #b3b3b3;
+    font-size: 12px;
+}
+
+.user-profile-glass img {
+    width: 40px;  /* Ajuste cette valeur selon tes besoins */
+    height: 40px; /* Doit être identique à la largeur pour un cercle parfait */
+    border-radius: 50%; /* Pour garder l'aspect arrondi */
+    object-fit: cover; /* Évite de déformer le GIF */
+}
